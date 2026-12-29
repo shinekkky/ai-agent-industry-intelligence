@@ -1,0 +1,4 @@
+# 统一换行符，避免跨平台 CRLF 噪声
+* text=auto
+*.csv text eol=lf
+*.md  text eol=lf

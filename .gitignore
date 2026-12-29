@@ -1,0 +1,17 @@
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# 本地/临时文件
+*.tmp
+*.log
+node_modules/
+__pycache__/
+*.pyc
+
+# 本地环境与密钥
+.env
+.env.local
+credentials*.json
