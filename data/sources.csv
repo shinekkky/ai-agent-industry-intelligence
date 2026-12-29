@@ -1,1 +1,54 @@
 source_id,title,publisher,publisher_type,publish_date,url,access_date,reliability,reliability_reason,data_type,metrics_covered,cited_in,last_updated
+SR-001,2026中国AI Agent行业发展研究报告(图解),36氪研究院,研究机构,2026-09,https://eu.36kr.com/en/p/4032427409609096,2026-12-29,高,专业研究机构一手图解,定量,市场规模/企业智能体数量,market_size.csv,2026-12-29
+SR-002,中国AI AGENT市场剖析及厂商推荐(3Q25),IDC,研究机构,2025-10,https://mfe-prod.idc.com/getdoc.jsp?containerId=CHC53058025,2026-12-29,高,权威机构官方报告,定量,企业级市场规模/厂商,market_size.csv,2026-12-29
+SR-003,2026年中国企业级AI Agent发展洞察报告,艾瑞咨询,研究机构,2026-08,https://news.iresearch.cn/content/202608/562773.shtml,2026-12-29,高,专业研究机构官方发布,定量,企业级市场规模/需求,market_size.csv,2026-12-29
+SR-004,China RMB 20.1T Agent Market解读(沙利文/头豹转引),agentmarketcap.ai,媒体,2026-08,https://agentmarketcap.ai/blog/2026/08/10/frost-sullivan-leadleo-china-agent-report,2026-12-29,中,二手转引沙利文/头豹报告,定量,全产业链经济价值规模,market_size.csv,2026-12-29
+SR-005,中国企业级AI Agent市场有多大,thinkingai.cn,媒体,2026-10,https://www.thinkingai.cn/blog/enterprise-ai-agent-market-size-growth-forecast/,2026-12-29,中,汇总多机构口径的二手转引,定量,多机构市场规模对比,market_size.csv,2026-12-29
+SR-006,2026中国企业级AI Agent发展洞察报告,界面新闻,媒体,2026-07,https://www.jiemian.com/article/14922528.html,2026-12-29,中,媒体解读研究机构报告,定量,企业级市场规模,market_size.csv,2026-12-29
+SR-007,2025年中国AI Agent企业发展潜力排名,中商情报网,研究机构,2025-05,https://m.askci.com/news/20250522/092749274787726935716103.shtml,2026-12-29,中,商业情报机构排名,定性+定量,企业排名,companies.csv,2026-12-29
+SR-010,AutoGLM开源:每台手机都可以成为AI手机,智谱AI,企业官方,2025-12,https://www.zhipuai.cn/zh/research/145,2026-12-29,高,企业官方公告,定性,产品能力/开源,products.csv/events.csv,2026-12-29
+SR-011,国产智能体智谱AutoGLM今起面向公众开放,央广网,媒体,2025-08-20,https://tech.cnr.cn/techph/20250820/t20250820_527329406.shtml,2026-12-29,高,权威媒体,定性,产品发布,events.csv,2026-12-29
+SR-012,智谱发布手机智能体AutoGLM 2.0,科技日报,媒体,2025-08-20,https://www.stdaily.com/web/gdxw/2025-08/20/content_388086.html,2026-12-29,高,权威媒体,定性,产品发布,events.csv,2026-12-29
+SR-013,字节跳动AI Agent平台扣子Coze正式上线3.0,36氪,媒体,2026-06,https://m.36kr.com/newsflashes/3834390811076487,2026-12-29,高,头部科技媒体,定性,产品发布,products.csv/events.csv,2026-12-29
+SR-014,字节跳动AI智能体平台扣子Coze 3.0版本上线,IT之家,媒体,2026-06,https://www.ithome.com/0/958/372.htm,2026-12-29,高,头部科技媒体,定性,产品发布,events.csv,2026-12-29
+SR-015,Coze扣子,百度百科,百科(二手),2026,https://baike.baidu.com/item/Coze%E6%89%A3%E5%AD%90/65707499,2026-12-29,中,二手百科需回溯原始来源,定性,产品发展历程,products.csv/events.csv,2026-12-29
+SR-016,腾讯元器停服后智能体迁移ADP操作指南,腾讯云开发者社区,企业官方,2026-11,https://cloud.tencent.cn/developer/article/2781677,2026-12-29,高,企业官方技术社区,定性+定量,产品/定价,products.csv/events.csv,2026-12-29
+SR-017,腾讯元器停止公众服务,澎湃新闻,媒体,2026-11,https://m.thepaper.cn/newsDetail_forward_34272004,2026-12-29,高,权威媒体,定性,产品停服,products.csv/events.csv,2026-12-29
+SR-018,千帆AppBuilder产品文档,百度,企业官方,2026,http://ai.baidu.com/ai-doc/AppBuilder/rm4i5r6sc,2026-12-29,高,企业官方文档,定性,产品功能/发布,products.csv,2026-12-29
+SR-019,阿里云百炼智能体应用文档,阿里云,企业官方,2026,https://www.alibabacloud.com/help/zh/model-studio/single-agent-application,2026-12-29,高,企业官方文档,定性,产品功能/Agent2.0,products.csv,2026-12-29
+SR-020,Qwen-Agent框架文档,阿里通义,企业官方,2026,https://qwenlm.github.io/Qwen-Agent/en/guide/get_started/quickstart/,2026-12-29,高,企业官方开源文档,定性,开源框架,products.csv,2026-12-29
+SR-021,Kimi Agent功能介绍与使用入口,Kimi帮助中心,企业官方,2025,https://www.kimi.com/help/agent/agent-overview,2026-12-29,高,企业官方文档,定性,产品功能,products.csv/events.csv,2026-12-29
+SR-022,Kimi首个Agent开启小范围灰度测试,新浪财经,媒体,2025-06-21,https://finance.sina.cn/2025-06-21/detail-infavpzh2845711.d.html,2026-12-29,高,权威媒体,定性,产品发布,events.csv,2026-12-29
+SR-023,MiniMax发布Hailuo 2.3模型与Media Agent,上海证券报,媒体,2025-10-28,https://www.cnstock.com/commonDetail/567324,2026-12-29,高,权威财经媒体,定性,产品发布,products.csv/events.csv,2026-12-29
+SR-024,MiniMax M2.7:开启模型的自我进化,MiniMax,企业官方,2026,https://www.minimax.cn/blog/minimax-m27,2026-12-29,高,企业官方博客,定性,模型/Agent能力,events.csv,2026-12-29
+SR-025,走进智能体时代:华为云开放Agentic Cloud,华为云,企业官方,2026,https://bbs.huaweicloud.com/blogs/509770,2026-12-29,高,企业官方博客,定性+定量,产品/生态,products.csv/events.csv,2026-12-29
+SR-026,华为云公布AI新布局:锚定行业智能体,腾讯新闻,媒体,2026-03-20,https://news.qq.com/rain/a/20260320A069NX00,2026-12-29,高,权威媒体,定性,战略发布,events.csv,2026-12-29
+SR-027,Dify产品分析:从开源应用框架到Agent管理平台,人人都是产品经理,媒体,2026,https://www.woshipm.com/evaluating/6503032.html,2026-12-29,中,行业媒体深度分析,定性+定量,产品/融资,products.csv/events.csv,2026-12-29
+SR-028,蚂蚁百宝箱智能体开发平台上新,科技日报,媒体,2026-05-21,https://www.stdaily.com/web/gdxw/2026-05/21/content_520179.html,2026-12-29,高,权威媒体,定性,产品发布,products.csv/events.csv,2026-12-29
+SR-029,蚂蚁百宝箱新品Tbox外滩大会发布,科技日报,媒体,2025-09-11,https://www.stdaily.com/web/gdxw/2025-09/11/content_399421.html,2026-12-29,高,权威媒体,定性,产品发布,products.csv/events.csv,2026-12-29
+SR-030,国内120+智能体开发平台大盘点,OFweek,媒体,2025-07,https://www.ofweek.com/ai/2025-07/ART-201717-8500-30667298.html,2026-12-29,中,行业媒体盘点,定性,平台格局,products.csv,2026-12-29
+SR-031,Agentic ERP系列:全球厂商格局与竞争战略,网易,媒体,2026,https://www.163.com/dy/article/KTSC680T05118ARK.html,2026-12-29,中,行业媒体分析,定性,ERP Agent厂商,products.csv,2026-12-29
+SR-032,Introducing the Model Context Protocol,Anthropic,企业官方,2024-11-25,https://www.anthropic.com/news/model-context-protocol,2026-12-29,高,官方公告,定性,生态标准,events.csv,2026-12-29
+SR-033,MCP协议演进史:从诞生到成熟,腾讯云开发者社区,企业官方,2025,https://cloud.tencent.cn/developer/article/2671410,2026-12-29,中,技术社区梳理,定性,协议演进,events.csv,2026-12-29
+SR-034,Manus带火电脑使用，一文看懂Computer Use Agent,钛媒体,媒体,2025,https://www.tmtpost.com/7502159.html,2026-12-29,高,权威科技媒体,定性,Computer Use,events.csv,2026-12-29
+SR-035,Computer Use,百度百科,百科(二手),2024,https://baike.baidu.com/item/Computer%20Use/68743570,2026-12-29,中,二手百科,定性,技术概念,events.csv,2026-12-29
+SR-036,RAGFlow开源仓库,InfiniFlow,开源仓库,2024,https://github.com/infiniflow/ragflow,2026-12-29,高,官方开源仓库,定性+定量,产品/开源,products.csv,2026-12-29
+SR-037,RAGFlow正式开源,亿欧,媒体,2024-04,https://www.iyiou.com/news/202404091063710,2026-12-29,高,行业媒体,定性,开源发布,events.csv,2026-12-29
+SR-038,北京智谱华章科技股份有限公司,百度百科,百科(二手),2026,https://baike.baidu.com/item/%E5%8C%97%E4%BA%AC%E6%99%BA%E8%B0%B1%E5%8D%8E%E7%AB%A0%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/65533755,2026-12-29,中,二手百科,定性+定量,公司/融资/上市,companies.csv,2026-12-29
+SR-039,AI京企智谱登陆港股,北京市科委,政府/官方,2026-01,https://kw.beijing.gov.cn/xwdt/kcyx/xwdtyqqy/202601/t20260108_4410266.html,2026-12-29,高,政府官方信息,定性+定量,上市/募资,events.csv,2026-12-29
+SR-040,Manus只花了9个月通关,钛媒体,媒体,2025-12,https://m.tmtpost.com/7828233.html,2026-12-29,高,权威科技媒体,定性+定量,融资/并购/时间线,products.csv/events.csv,2026-12-29
+SR-041,Manus,百度百科,百科(二手),2026,https://baike.baidu.com/item/Manus/65463546,2026-12-29,中,二手百科,定性+定量,产品/公司,events.csv,2026-12-29
+SR-042,Meta收购智能体公司,光明网,媒体,2025-12-30,https://m.gmw.cn/toutiao/2025-12/30/content_38509531.htm,2026-12-29,高,权威媒体,定性,并购,events.csv,2026-12-29
+SR-043,杭州深度求索人工智能基础技术研究有限公司,百度百科,百科(二手),2026,https://baike.baidu.com/item/%E6%9D%AD%E5%B7%9E%E6%B7%B1%E5%BA%A6%E6%B1%82%E7%B4%A2%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%9F%BA%E7%A1%80%E6%8A%80%E6%9C%AF%E7%A0%94%E7%A9%B6%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/64541110,2026-12-29,中,二手百科,定性+定量,公司/模型,companies.csv/events.csv,2026-12-29
+SR-044,基模五强崛起:谁将主导中国大模型终极之战,澎湃新闻(甲子光年),媒体,2026,https://www.thepaper.cn/newsDetail_forward_30805169,2026-12-29,中,媒体转引研究机构,定性,竞争格局,companies.csv,2026-12-29
+SR-045,从华科大校园到Meta副总裁，肖弘的Manus为什么值钱,界面新闻,媒体,2026,https://m.jiemian.com/article/13834253.html,2026-12-29,高,权威媒体,定性+定量,公司/人物/融资,companies.csv,2026-12-29
+SR-046,商汤科技发布旗舰多模态基座模型日日新SenseNova U1 Pro,cmbi,媒体,2026,https://www.cmbi.com.hk/article/13342.html,2026-12-29,中,行业媒体,定性,产品/模型,products.csv,2026-12-29
+SR-047,MiniMax,百度百科,百科(二手),2026,https://baike.baidu.com/item/MiniMax/63388942,2026-12-29,中,二手百科,定性+定量,公司/产品/上市,companies.csv/events.csv,2026-12-29
+SR-048,雅砻江公司联合华为打造水风光一体化智慧运营大模型,华为企业业务,企业官方,2026,https://e.huawei.com/cn/news/2026/industries/grid/first-hydropower-wind-solar-model,2026-12-29,高,企业官方案例,定性,行业落地,events.csv,2026-12-29
+SR-049,华为云发布AI新战略:以行业智能体为枢纽,中关村在线,媒体,2026-03,https://ai.zol.com.cn/1150/11509228.html,2026-12-29,中,行业媒体,定性,战略发布,events.csv,2026-12-29
+SR-050,百度千帆大模型平台文档,百度,企业官方,2026,https://cloud.baidu.com/doc/qianfan/s/Amh4strox,2026-12-29,高,企业官方文档,定性,产品功能,products.csv,2026-12-29
+SR-051,百宝箱,百度百科,百科(二手),2026,https://baike.baidu.com/item/%E7%99%BE%E5%AE%9D%E7%AE%B1/64877816,2026-12-29,中,二手百科,定性,产品,products.csv,2026-12-29
+SR-052,字节跳动AI Agent平台上线3.0全新版本,网易,媒体,2026,https://www.163.com/dy/article/KUG04SBA05198CJN.html,2026-12-29,中,门户媒体转载,定性,产品发布,events.csv,2026-12-29
+SR-053,2026 China AI Agent Industry Development Research Report,36氪研究院,研究机构,2026,https://eu.36kr.com/en/p/3993945763314432,2026-12-29,高,专业研究机构,定性+定量,行业研究,market_size.csv,2026-12-29
+SR-054,MiniMax发布最新视频生成模型海螺2.3,新浪财经,媒体,2025-10-29,https://finance.sina.com.cn/roll/2025-10-29/doc-infvpqhr8123712.shtml,2026-12-29,高,权威媒体,定性,产品发布,events.csv,2026-12-29
+SR-055,MiniMax技术产品五连发,中国证券网,媒体,2025-06,https://m.cnstock.com/commonDetail/458034,2026-12-29,高,权威财经媒体,定性,产品发布,events.csv,2026-12-29

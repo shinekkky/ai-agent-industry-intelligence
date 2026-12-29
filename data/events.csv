@@ -1,1 +1,49 @@
 event_id,date,company_id,product_id,event_type,title,description,significance,fact_type,source_id,source_url,backtracked,last_updated
+EV-001,2023-11,CO-004,PR-001,产品发布,扣子海外版Coze上线,字节跳动在海外上线智能体开发平台Coze,标志字节入局Agent开发平台赛道。[分析]为后续国内版扣子奠定产品基础,公开事实,SR-015,https://baike.baidu.com/item/Coze%E6%89%A3%E5%AD%90/65707499,是,2026-12-29
+EV-002,2023-05,CO-013,PR-012,开源发布,Dify开源,Dify开源LLM应用开发平台上线GitHub,中国开源Agent编排平台代表,公开事实,SR-027,https://www.woshipm.com/evaluating/6503032.html,是,2026-12-29
+EV-003,2024-02-01,CO-004,PR-001,产品发布,扣子国内版上线,字节跳动在国内上线智能体开发平台扣子,Agent开发平台进入国内竞争,公开事实,SR-015,https://baike.baidu.com/item/Coze%E6%89%A3%E5%AD%90/65707499,是,2026-12-29
+EV-004,2024-05,CO-004,PR-001,产品发布,火山引擎大会扣子正式发布,字节在火山引擎大会正式发布扣子并推出专业版,标志扣子商业化启动,公开事实,SR-015,https://baike.baidu.com/item/Coze%E6%89%A3%E5%AD%90/65707499,是,2026-12-29
+EV-005,2024-05,CO-002,PR-005,产品发布,腾讯元器上线,腾讯推出一站式AI智能体创作与分发平台元器,面向C端与轻量开发者,公开事实,SR-017,https://m.thepaper.cn/newsDetail_forward_34272004,是,2026-12-29
+EV-006,2024-09-05,CO-011,PR-016,产品发布,支付宝百宝箱智能体开发平台推出,蚂蚁在外滩大会启动智能体生态开放计划并推出百宝箱,大厂入局生态型智能体平台,公开事实,SR-029,https://www.stdaily.com/web/gdxw/2025-09/11/content_399421.html,是,2026-12-29
+EV-007,2024-10-22,无,无,技术突破,Anthropic发布Claude Computer Use(全球参照),Claude 3.5 Sonnet新增操作电脑能力,开创Computer Use方向。对国内Agent形态有示范效应,公开事实,SR-034,https://www.tmtpost.com/7502159.html,是,2026-12-29
+EV-008,2024-10-25,CO-006,PR-008,产品发布,智谱发布AutoGLM 1.0,智谱发布首个能完成完整操作链路的手机智能体,被视为全球首个Phone Use能力Agent,公开事实,SR-010,https://www.zhipuai.cn/zh/research/145,是,2026-12-29
+EV-009,2024-11-25,无,无,生态发展,Anthropic发布MCP模型上下文协议,Anthropic发布开放标准MCP连接AI与数据系统,成为Agent工具调用的事实标准。后续获OpenAI等采纳,公开事实,SR-032,https://www.anthropic.com/news/model-context-protocol,是,2026-12-29
+EV-010,2024-11,CO-012,PR-011,融资,Manus母公司蝴蝶效应完成A轮,红杉中国腾讯真格等投资投后估值8500万美元,Manus早期资本积累,公开事实,SR-040,https://m.tmtpost.com/7828233.html,是,2026-12-29
+EV-011,2024-12,CO-019,无,技术突破,DeepSeek V3发布,深度求索发布开源模型DeepSeek V3,低成本高性能开源模型引发行业震动,公开事实,SR-043,https://baike.baidu.com/item/%E6%9D%AD%E5%B7%9E%E6%B7%B1%E5%BA%A6%E6%B1%82%E7%B4%A2%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%9F%BA%E7%A1%80%E6%8A%80%E6%9C%AF%E7%A0%94%E7%A9%B6%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/64541110,是,2026-12-29
+EV-012,2025-01,CO-019,无,技术突破,DeepSeek R1推理模型发布,深度求索发布推理模型R1性能对标o1且开源,R1成为国内Agent底座主流模型,公开事实,SR-043,https://baike.baidu.com/item/%E6%9D%AD%E5%B7%9E%E6%B7%B1%E5%BA%A6%E6%B1%82%E7%B4%A2%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%9F%BA%E7%A1%80%E6%8A%80%E6%9C%AF%E7%A0%94%E7%A9%B6%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/64541110,是,2026-12-29
+EV-013,2025-01-23,无,无,技术突破,OpenAI发布Operator(全球参照),OpenAI推出浏览器智能体Operator,全球Agent竞争加速,公开事实,SR-034,https://www.tmtpost.com/7502159.html,是,2026-12-29
+EV-014,2025-03-06,CO-012,PR-011,产品发布,Manus邀请制上线,Manus以邀请制上线被称为全球首款通用Agent,引发国内Agent热潮,公开事实,SR-040,https://m.tmtpost.com/7828233.html,是,2026-12-29
+EV-015,2025-03-11,CO-012,PR-011,战略合作,Manus与阿里通义千问战略合作,Manus宣布与阿里通义千问合作,Agent创业公司与大模型厂商合作示例,公开事实,SR-040,https://m.tmtpost.com/7828233.html,是,2026-12-29
+EV-016,2025-04,CO-012,PR-011,融资,Manus完成B轮融资,Benchmark领投投后估值近5亿美元,Manus估值快速攀升,公开事实,SR-040,https://m.tmtpost.com/7828233.html,是,2026-12-29
+EV-017,2025-04-20,CO-004,PR-002,产品发布,扣子空间发布,字节发布扣子空间开启Agent协作形态,Agent从单体走向协作,公开事实,SR-015,https://baike.baidu.com/item/Coze%E6%89%A3%E5%AD%90/65707499,是,2026-12-29
+EV-018,2025-05,CO-002,PR-004,产品发布,腾讯云ADP上线,腾讯云智能体开发平台ADP由知识引擎升级而来面向B端,腾讯Agent平台转向企业级,公开事实,SR-016,https://cloud.tencent.cn/developer/article/2781677,是,2026-12-29
+EV-019,2025-05,CO-012,PR-011,商业化进展,Manus向全球用户开放注册,Manus取消邀请制向全球开放,Manus商业化提速,公开事实,SR-040,https://m.tmtpost.com/7828233.html,是,2026-12-29
+EV-020,2025-06-20,CO-007,PR-009,产品发布,Kimi-Researcher深度研究灰度测试,月之暗面发布首个Agent产品Kimi-Researcher,大模型原生企业Agent化开端,公开事实,SR-022,https://finance.sina.cn/2025-06-21/detail-infavpzh2845711.d.html,是,2026-12-29
+EV-021,2025-06-23,CO-008,PR-010,产品发布,MiniMax发布MiniMax Agent,MiniMax技术发布周推出通用智能体MiniMax Agent,大模型原生企业Agent化,公开事实,SR-023,https://www.cnstock.com/commonDetail/567324,是,2026-12-29
+EV-022,2025-07-26,CO-004,PR-001,开源发布,扣子核心能力开源,字节开源Coze Studio与Coze Loop(Apache 2.0),开发平台开源争夺开发者生态,公开事实,SR-015,https://baike.baidu.com/item/Coze%E6%89%A3%E5%AD%90/65707499,是,2026-12-29
+EV-023,2025-08-20,CO-006,PR-008,产品发布,AutoGLM 2.0面向公众开放,智谱AutoGLM 2.0无需邀请码面向公众开放三端可用,手机Agent走向大众,公开事实,SR-011,https://tech.cnr.cn/techph/20250820/t20250820_527329406.shtml,是,2026-12-29
+EV-024,2025-09-05,CO-007,PR-009,产品发布,Kimi K2模型发布,月之暗面发布K2模型(32B激活/1T总参)作为原生Agent,模型即Agent路线,公开事实,SR-021,https://www.kimi.com/help/agent/agent-overview,是,2026-12-29
+EV-025,2025-09-11,CO-011,PR-016,产品发布,蚂蚁Tbox超级智能体发布,蚂蚁在外滩大会发布Tbox多智能体协同产品,群体智能方向探索,公开事实,SR-029,https://www.stdaily.com/web/gdxw/2025-09/11/content_399421.html,是,2026-12-29
+EV-026,2025-09-26,CO-007,PR-009,产品发布,月之暗面OK Computer内测,月之暗面发布全栈智能体OK Computer小范围内测,Agent从对话到自主执行,公开事实,SR-021,https://www.kimi.com/help/agent/agent-overview,是,2026-12-29
+EV-027,2025-09,CO-007,PR-009,商业化进展,月之暗面开启订阅付费,月之暗面首开订阅49/99/199元三档,大模型原生企业商业化探索,公开事实,SR-022,https://finance.sina.cn/2025-06-21/detail-infavpzh2845711.d.html,是,2026-12-29
+EV-028,2025-09,CO-002,PR-004,版本升级,腾讯云ADP 3.0发布,ADP 3.0集成RAG/Workflow/Multi-Agent/模型广场,腾讯企业级Agent平台完善,公开事实,SR-016,https://cloud.tencent.cn/developer/article/2781677,是,2026-12-29
+EV-029,2025-10-28,CO-008,PR-010,产品发布,MiniMax发布海螺2.3与Media Agent,海螺2.3视频模型与Media Agent同步上线,视频创作Agent化,公开事实,SR-023,https://www.cnstock.com/commonDetail/567324,是,2026-12-29
+EV-030,2025-12-09,CO-006,PR-008,开源发布,智谱开源AutoGLM,智谱以MIT许可开源AutoGLM模型代码以Apache-2.0托管,手机Agent模型开源,公开事实,SR-010,https://www.zhipuai.cn/zh/research/145,是,2026-12-29
+EV-031,2025-12-30,CO-012,PR-011,并购,Meta宣布收购蝴蝶效应(Manus),Meta官宣以数十亿美元收购Manus母公司,Manus成为AI Agent标杆并购案,公开事实,SR-042,https://m.gmw.cn/toutiao/2025-12/30/content_38509531.htm,是,2026-12-29
+EV-032,2025-12,CO-012,PR-011,商业化进展,Manus宣布ARR突破1亿美元,Manus自述ARR突破1亿美元并处理超147万亿token,需注意为企业自述数据,企业声明,SR-040,https://m.tmtpost.com/7828233.html,是,2026-12-29
+EV-033,2026-01-08,CO-006,无,市场进入,智谱港交所上市,智谱在港交所主板挂牌(02513.HK)募资约43亿港元,大模型原生企业首登港股,公开事实,SR-039,https://kw.beijing.gov.cn/xwdt/kcyx/xwdtyqqy/202601/t20260108_4410266.html,是,2026-12-29
+EV-034,2026-01,CO-008,无,市场进入,MiniMax港股上市,MiniMax在港股上市,大模型原生企业资本化,公开事实,SR-047,https://baike.baidu.com/item/MiniMax/63388942,是,2026-12-29
+EV-035,2026-01-19,CO-004,PR-001,版本升级,扣子2.0品牌升级上线,字节扣子2.0品牌升级,扣子产品矩阵成熟,公开事实,SR-013,https://m.36kr.com/newsflashes/3834390811076487,是,2026-12-29
+EV-036,2026-01,CO-002,PR-004,产品发布,腾讯云ADP国内首发AI原生Widget,ADP发布AI原生Widget交互组件,Agent交互体验创新,公开事实,SR-016,https://cloud.tencent.cn/developer/article/2781677,是,2026-12-29
+EV-037,2026-01,CO-007,PR-009,版本升级,Kimi K2.5发布引入Agent集群,月之暗面K2.5引入Agent Swarm,Agent协作形态演进,公开事实,SR-021,https://www.kimi.com/help/agent/agent-overview,是,2026-12-29
+EV-038,2026-03,CO-013,PR-012,融资,Dify完成3000万美元Pre-A轮,Dify获红杉中国领投3000万美元投后估值约1.8亿美元,开源Agent平台资本认可,公开事实,SR-027,https://www.woshipm.com/evaluating/6503032.html,是,2026-12-29
+EV-039,2026-03-20,CO-005,无,战略发布,华为云发布行业智能体AI新战略,华为云CEO宣布以行业智能体为中心构建企业级AI,华为Agent战略定调,公开事实,SR-026,https://news.qq.com/rain/a/20260320A069NX00,是,2026-12-29
+EV-040,2026-04,CO-005,PR-015,产品发布,华为云AgentArts企业商用版公测,华为企业级智能体开发平台AgentArts公测,华为Agent平台商业化,公开事实,SR-025,https://bbs.huaweicloud.com/blogs/509770,是,2026-12-29
+EV-041,2026-04,CO-014,PR-013,融资,FastGPT完成A轮并更名环际云计算,FastGPT完成A轮融资并更名环际云计算,开源RAG平台商业化,公开事实,SR-027,https://www.woshipm.com/evaluating/6503032.html,是,2026-12-29
+EV-042,2026-04-27,CO-012,PR-011,政策监管,发改委禁止Meta-Manus投资交易,国家发改委外商投资安全审查决定禁止Meta收购Manus,跨境AI并购监管案例,公开事实,SR-040,https://m.tmtpost.com/7828233.html,是,2026-12-29
+EV-043,2026-05-21,CO-011,PR-016,产品发布,蚂蚁百宝箱AI构建能力上线,百宝箱上线自然语言一键生成企业级智能体,生态型平台能力增强,公开事实,SR-028,https://www.stdaily.com/web/gdxw/2026-05/21/content_520179.html,是,2026-12-29
+EV-044,2026-06-01,CO-004,PR-001,版本升级,扣子3.0正式上线,扣子3.0支持多人多Agent协作与本地Agent接入,Agent协作与生态开放,公开事实,SR-013,https://m.36kr.com/newsflashes/3834390811076487,是,2026-12-29
+EV-045,2026-07,CO-013,PR-012,版本升级,Dify发布Dify Agent与MCP支持,Dify 2026年7月发布Agent能力与MCP支持,开源平台Agent化,公开事实,SR-027,https://www.woshipm.com/evaluating/6503032.html,是,2026-12-29
+EV-046,2026-08-11,CO-012,PR-011,战略发布,Manus恢复独立公司运营,Manus宣布与Meta分离恢复独立运营,跨境并购监管影响落地,公开事实,SR-040,https://m.tmtpost.com/7828233.html,是,2026-12-29
+EV-047,2026-10-29,CO-004,PR-001,产品调整,扣子企业版下线公告,字节发布扣子企业版下线公告,平台产品线调整,公开事实,SR-013,https://m.36kr.com/newsflashes/3834390811076487,是,2026-12-29
+EV-048,2026-11-09,CO-002,PR-005,产品调整,腾讯元器正式停服,腾讯元器停止服务存量智能体迁移至ADP,腾讯Agent产品线收敛至企业级,公开事实,SR-017,https://m.thepaper.cn/newsDetail_forward_34272004,是,2026-12-29

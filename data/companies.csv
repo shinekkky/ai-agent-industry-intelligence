@@ -1,1 +1,22 @@
-company_id,company_name_cn,company_name_en,parent_group,founded_year,hq_city,company_type,financing_stage,key_investors,employee_count,is_public,agent_category,agent_products,fact_type,source_id,data_completeness,last_updated
+company_id,company_name_cn,company_name_en,founded_year,hq_city,company_type,financing_stage,agent_products,market_layer,target_customer,application_scenario,source_url,evidence_level,data_completeness,last_updated
+CO-001,阿里巴巴,Alibaba Group,1999,杭州,综合科技与云平台厂商,已上市(NYSE/HKEX),阿里云百炼智能体/通义千问,L1+L2,企业+开发者+个人,办公/客服/研发/通用助手,https://www.alibabacloud.com/help/zh/model-studio/single-agent-application,高,部分,2026-12-29
+CO-002,腾讯,Tencent,1998,深圳,综合科技与云平台厂商,已上市(HKEX),腾讯云智能体开发平台ADP/腾讯元宝,L1+L2,企业+个人,办公/客服/营销/通用助手,https://cloud.tencent.cn/developer/article/2781677,高,部分,2026-12-29
+CO-003,百度,Baidu,2000,北京,综合科技与云平台厂商,已上市(NASDAQ/HKEX),百度千帆AppBuilder/文心智能体平台,L1+L2,企业+开发者+个人,办公/客服/营销/通用助手,http://ai.baidu.com/ai-doc/AppBuilder/rm4i5r6sc,高,部分,2026-12-29
+CO-004,字节跳动,ByteDance,2012,北京,综合科技与云平台厂商,非上市,扣子Coze/豆包/豆包工作,L1+L2,企业+开发者+个人,办公/营销/个人助理,https://m.36kr.com/newsflashes/3834390811076487,高,部分,2026-12-29
+CO-005,华为,Huawei,1987,深圳,综合科技与云平台厂商,非上市,华为云AgentArts/盘古大模型,L1+L3,企业+开发者,行业垂直/政企/研发,https://bbs.huaweicloud.com/blogs/509770,高,部分,2026-12-29
+CO-006,智谱,Zhipu AI (Z.ai),2019,北京,大模型原生企业,已上市(HKEX 02513；2026-01),AutoGLM/GLM,L1+L2,企业+开发者+个人,个人助理/办公/研发,https://www.zhipuai.cn/zh/research/145,高,完整,2026-12-29
+CO-007,月之暗面,Moonshot AI,2023,北京,大模型原生企业,非上市(融资),Kimi Agent/OK Computer,L2,个人+企业,个人助理/深度研究/办公,https://www.kimi.com/help/agent/agent-overview,高,部分,2026-12-29
+CO-008,MiniMax(稀宇科技),MiniMax,2021,上海,大模型原生企业,已上市(HKEX；2026-01),MiniMax Agent/海螺AI,L2,企业+个人+开发者,视频创作/个人助理/办公,https://www.cnstock.com/commonDetail/567324,高,部分,2026-12-29
+CO-009,科大讯飞,iFlytek,1999,合肥,AI专业厂商,已上市(SZSE 002230),讯飞星火/星辰Agent,L2+L3,企业+个人+开发者,教育/医疗/金融/政务,https://m.askci.com/news/20250522/092749274787726935716103.shtml,高,部分,2026-12-29
+CO-010,商汤科技,SenseTime,2014,上海,AI专业厂商,已上市(HKEX 0020),日日新SenseNova/办公小浣熊,L2+L4,企业+开发者,办公/多模态/具身智能,https://www.cmbi.com.hk/article/13342.html,高,部分,2026-12-29
+CO-011,蚂蚁集团,Ant Group,2014,杭州,综合科技与云平台厂商,非上市,蚂蚁百宝箱/Tbox,L1+L2,企业+商家+个人,生活服务/营销/政务,https://www.stdaily.com/web/gdxw/2025-09/11/content_399421.html,高,部分,2026-12-29
+CO-012,蝴蝶效应(Manus),Butterfly Effect,2023,北京,Agent创业公司,非上市(融资；曾拟被Meta收购),Manus/Monica,L2+L3,个人+企业,通用任务执行/浏览器操作/办公,https://m.tmtpost.com/7828233.html,高,部分,2026-12-29
+CO-013,Dify(苏州语灵),LangGenius,2023,苏州,Agent创业公司,非上市(Pre-A),Dify,L1,企业+开发者,应用编排/私有化部署,https://www.woshipm.com/evaluating/6503032.html,高,部分,2026-12-29
+CO-014,FastGPT(环界云计算),FastGPT/Sealos,2022,未知,Agent创业公司,非上市(A轮),FastGPT,L1,企业+开发者,知识库RAG/私有化部署,https://www.woshipm.com/evaluating/6503032.html,中,部分,2026-12-29
+CO-015,用友网络,Yonyou,1988,北京,SaaS与企业软件厂商,已上市(SSE 600588),YonGPT/数智员工,L3,企业,财务/人力/供应链/ERP,https://www.ofweek.com/ai/2025-07/ART-201717-8500-30667298.html,高,部分,2026-12-29
+CO-016,金蝶国际,Kingdee,1993,深圳,SaaS与企业软件厂商,已上市(HKEX 0268),苍穹Agent平台/灵基,L3,企业,财务/人力/供应链/ERP,https://www.163.com/dy/article/KTSC680T05118ARK.html,高,部分,2026-12-29
+CO-017,实在智能,Intelligence Indeed,2018,杭州,AI专业厂商,非上市(融资),实在Agent/TARS,L3,企业,财务/自动化/RPA,https://www.ofweek.com/ai/2025-07/ART-201717-8500-30667298.html,中,部分,2026-12-29
+CO-018,英飞流(InfiniFlow),InfiniFlow,2023,上海,Agent创业公司,非上市(天使轮),RAGFlow,L1,企业+开发者,知识库RAG/私有化部署,https://github.com/infiniflow/ragflow,高,部分,2026-12-29
+CO-019,深度求索,DeepSeek,2023,杭州,大模型原生企业,非上市,DeepSeek-R1/V3(开源推理模型),L1,开发者+企业,模型基座/推理/Agent生态,https://baike.baidu.com/item/%E6%9D%AD%E5%B7%9E%E6%B7%B1%E5%BA%A6%E6%B1%82%E7%B4%A2%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%9F%BA%E7%A1%80%E6%8A%80%E6%9C%AF%E7%A0%94%E7%A9%B6%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/64541110,中,部分,2026-12-29
+CO-020,阶跃星辰,StepFun,2023,上海,大模型原生企业,非上市(融资),Step系列模型(Agentic能力),L1+L2,企业+开发者,模型基座/多模态Agent,https://www.thepaper.cn/newsDetail_forward_30805169,中,部分,2026-12-29
+CO-021,零一万物,01.AI,2023,北京,大模型原生企业,非上市(融资),Yi系列模型(轻量级),L1,企业+开发者,模型基座/轻量级应用,https://www.thepaper.cn/newsDetail_forward_30805169,低,部分,2026-12-29
