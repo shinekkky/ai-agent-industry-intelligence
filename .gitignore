@@ -15,3 +15,6 @@ __pycache__/
 .env
 .env.local
 credentials*.json
+
+# 内部规划与执行记录（不公开）
+docs/04-task-plan.md

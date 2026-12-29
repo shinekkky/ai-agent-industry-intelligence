@@ -1,6 +1,6 @@
 # 03 · 数据结构与字段设计
 
-> 状态：Round 0 产出。本文是 `data/` 下所有 CSV 的字段规范（单一事实来源）。
+> 本文是 `data/` 下所有 CSV 的字段规范（单一事实来源）。
 > 原则：字段一旦确定不反复修改；后续只做「填行」，不做「改表」。确需扩展时，新增字段并在此文档同步登记，不删除既有字段。
 
 ## 0. 通用约定
@@ -9,7 +9,7 @@
 - ID 规则：`CO-001`（企业）、`PR-001`（产品）、`EV-001`（事件）、`MK-001`（市场数据）、`SR-001`（来源）。
 - 空值/未知：统一填 `未知`（中文字符串），不填空字符串，以便与「遗漏」区分。
 - `fact_type` 枚举：`公开事实` / `企业声明` / `第三方估算` / `分析`。
-- `last_updated`：格式 `Round N · YYYY-MM-DD`。
+- `last_updated`：格式 `YYYY-MM-DD`。
 
 ## 1. 企业数据库 `data/companies.csv`
 
@@ -31,7 +31,7 @@
 | fact_type | string | 本条记录的事实类型（企业基本面多为公开事实） | 公开事实 |
 | source_id | string | 主来源 ID（关联 sources.csv） | SR-001 |
 | data_completeness | string | 完整/部分/低 | 部分 |
-| last_updated | string | 更新时间 | Round 1 · 2026-12-29 |
+| last_updated | string | 更新时间 | 2026-12-29 |
 
 ## 2. 产品数据库 `data/products.csv`
 
@@ -53,7 +53,7 @@
 | fact_type | string | 事实类型 | 公开事实 |
 | source_id | string | 主来源 ID | SR-0XX |
 | data_completeness | string | 完整/部分/低 | 部分 |
-| last_updated | string | 更新时间 | Round 2 · 2026-12-29 |
+| last_updated | string | 更新时间 | 2026-12-29 |
 
 ## 3. 行业事件库 `data/events.csv`
 
@@ -71,7 +71,7 @@
 | source_id | string | 主来源 ID | SR-0XX |
 | source_url | string | 来源链接 | https://… |
 | backtracked | string | 是否回溯原始来源：是/否 | 是 |
-| last_updated | string | 更新时间 | Round 1 · 2026-12-29 |
+| last_updated | string | 更新时间 | 2026-12-29 |
 
 > 说明：`significance` 为分析判断字段，与 `fact_type`（描述事件本身的事实类型）分开，避免把「事实」与「解读」混为一谈。
 
@@ -92,7 +92,7 @@
 | methodology_note | string | 机构方法说明（若有） | 机构未披露 |
 | fact_type | string | 事实类型（市场规模多为第三方估算） | 第三方估算 |
 | comparability | string | 与其他口径可比性说明（[分析]） | 见下 |
-| last_updated | string | 更新时间 | Round 1 · 2026-12-29 |
+| last_updated | string | 更新时间 | 2026-12-29 |
 
 ## 5. 来源注册表 `data/sources.csv`
 
@@ -110,7 +110,7 @@
 | data_type | string | 定性/定量/混合 | 定量 |
 | metrics_covered | string | 覆盖指标 | 定价、功能 |
 | cited_in | string | 被引用的模块/表 | products.csv |
-| last_updated | string | 更新时间 | Round 1 · 2026-12-29 |
+| last_updated | string | 更新时间 | 2026-12-29 |
 
 ## 6. 关联关系（数据血缘）
 
