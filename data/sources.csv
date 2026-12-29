@@ -52,3 +52,7 @@ SR-052,字节跳动AI Agent平台上线3.0全新版本,网易,媒体,2026,https:
 SR-053,2026 China AI Agent Industry Development Research Report,36氪研究院,研究机构,2026,https://eu.36kr.com/en/p/3993945763314432,2026-12-29,高,专业研究机构,定性+定量,行业研究,market_size.csv,2026-12-29
 SR-054,MiniMax发布最新视频生成模型海螺2.3,新浪财经,媒体,2025-10-29,https://finance.sina.com.cn/roll/2025-10-29/doc-infvpqhr8123712.shtml,2026-12-29,高,权威媒体,定性,产品发布,events.csv,2026-12-29
 SR-055,MiniMax技术产品五连发,中国证券网,媒体,2025-06,https://m.cnstock.com/commonDetail/458034,2026-12-29,高,权威财经媒体,定性,产品发布,events.csv,2026-12-29
+SR-056,智能体规范应用与创新发展实施意见,中国网信办,政府/官方,2026-05-08,https://www.cac.gov.cn/2026-05/08/c_1779979789523320.htm,2026-12-29,高,政府政策原文,定性,政策方向,events.csv,2026-12-29
+SR-057,华为发布智果AgentArts企业Agent平台规模化落地进展,华为,企业官方,2026-09-18,https://www.huawei.com/cn/news/2026/9/hc-agentic-infra-industry-ai,2026-12-29,高,企业官方新闻稿(数据为企业声明),定性+定量,客户覆盖/落地,events.csv,2026-12-29
+SR-058,腾讯发布Buddy One套件及WorkBuddy企业版,央广网,媒体,2026-10-29,https://tech.cnr.cn/techgd/20261029/t20261029_527856346.shtml,2026-12-29,高,权威媒体,定性,产品发布,events.csv/products.csv,2026-12-29
+SR-059,沙利文联合头豹发布企业级Agent智能体解决方案市场报告,沙利文/头豹,研究机构,2026-11-11,https://www.frostchina.com/content/insight/detail/6af4275c91215513012b15a2,2026-12-29,高,研究机构官方发布,定性,落地约束/需求,events.csv,2026-12-29

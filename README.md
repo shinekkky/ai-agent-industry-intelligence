@@ -15,16 +15,16 @@
 | 表 | 文件 | 说明 |
 |----|------|------|
 | 企业数据库 | [data/companies.csv](data/companies.csv) | 21 家候选企业：主体、成立时间、类型、上市/融资状态、Agent 产品、市场层级、目标客户 |
-| 产品数据库 | [data/products.csv](data/products.csv) | 21 个 Agent 产品：类型、能力、模型、工具/MCP/工作流/多 Agent 支持、部署、定价 |
-| 行业事件库 | [data/events.csv](data/events.csv) | 48 条 2024–2026 行业事件：发布、融资、并购、政策、生态 |
+| 产品数据库 | [data/products.csv](data/products.csv) | 22 个 Agent 产品：类型、能力、模型、工具/MCP/工作流/多 Agent 支持、部署、定价 |
+| 行业事件库 | [data/events.csv](data/events.csv) | 52 条 2024–2026 行业事件：发布、融资、并购、政策、生态 |
 | 市场规模数据 | [data/market_size.csv](data/market_size.csv) | 13 条多机构市场规模与口径对比（IDC/艾瑞/沙利文/艾媒/赛迪/信通院） |
-| 来源注册表 | [data/sources.csv](data/sources.csv) | 53 条来源记录：机构、类型、链接、可信度评级 |
+| 来源注册表 | [data/sources.csv](data/sources.csv) | 57 条来源记录：机构、类型、链接、可信度评级 |
 
 字段定义与表间关联见 [docs/05-round1-data-dictionary.md](docs/05-round1-data-dictionary.md)。
 
 ## 当前数据规模
 
-- 企业 21 家、产品 21 个、事件 48 条、市场规模 13 条、来源 53 条。
+- 企业 21 家、产品 22 个、事件 52 条、市场规模 13 条、来源 57 条。
 - 事实四分类：公开事实 / 企业声明 / 第三方估算 / 分析。
 - 数据已通过自动化校验（见下文「数据质量」）。
 
