@@ -10,7 +10,7 @@
 - **研究问题**：谁在竞争（竞争格局）、如何赚钱（商业模式）、需求在哪（客户与用户）、壁垒与机会在哪（战略判断）。
 - **质量底线**：不编造任何市场规模、企业收入、用户数量、融资数据或产品功能；所有关键数据必须有来源、日期、统计口径和单位；严格区分「公开事实 / 企业声明 / 第三方估算 / 分析判断」。
 
-## 数据库结构（5 张表）
+## 数据库结构（7 张表）
 
 | 表 | 文件 | 说明 |
 |----|------|------|
@@ -19,12 +19,15 @@
 | 行业事件库 | [data/events.csv](data/events.csv) | 52 条 2024–2026 行业事件：发布、融资、并购、政策、生态 |
 | 市场规模数据 | [data/market_size.csv](data/market_size.csv) | 13 条多机构市场规模与口径对比（IDC/艾瑞/沙利文/艾媒/赛迪/信通院） |
 | 来源注册表 | [data/sources.csv](data/sources.csv) | 57 条来源记录：机构、类型、链接、可信度评级 |
+| 竞品矩阵 | [data/competitive_matrix.csv](data/competitive_matrix.csv) | 22 个产品的定位、目标客户、生态集成、竞争范围（Round 2） |
+| 能力矩阵 | [data/product_capabilities.csv](data/product_capabilities.csv) | 22 产品 × 6 维度 = 132 条能力证据记录（Round 2） |
 
 字段定义与表间关联见 [docs/05-round1-data-dictionary.md](docs/05-round1-data-dictionary.md)。
 
 ## 当前数据规模
 
 - 企业 21 家、产品 22 个、事件 52 条、市场规模 13 条、来源 57 条。
+- 竞品矩阵 22 条、能力矩阵 132 条（22 产品 × 6 维度）。
 - 事实四分类：公开事实 / 企业声明 / 第三方估算 / 分析。
 - 数据已通过自动化校验（见下文「数据质量」）。
 
@@ -43,35 +46,49 @@
 │   ├── 01-research-framework.md # 研究范围、对象定义、市场分类
 │   ├── 02-methodology.md        # 研究方法、来源层级、质量规范
 │   ├── 03-data-schema.md        # 数据结构与字段设计
-│   └── 05-round1-data-dictionary.md # 数据字典（字段/枚举/关联）
-├── data/                        # 结构化数据库（5 张 CSV）
-├── analysis/                    # 分析产物（行业时间线等）
-│   └── industry-timeline.md     # 2024–2026 行业发展脉络
-├── scripts/                     # 数据校验脚本
-│   └── validate_research_data.py
-├── tests/                       # pytest 测试
-│   └── test_research_data.py
-├── verification/                # 数据质量报告
+│   ├── 05-round1-data-dictionary.md # 数据字典（字段/枚举/关联）
+│   └── 06-round2-methodology.md # Round 2 方法论（分类/定位/能力评价）
+├── data/                        # 结构化数据库（7 张 CSV）
+├── analysis/                    # 分析产物
+│   ├── industry-timeline.md     # 2024–2026 行业发展脉络
+│   ├── player-landscape.md      # 玩家地图（四类 21 家）
+│   ├── product-positioning.md   # 产品定位矩阵
+│   ├── competitive-analysis.md  # 六维能力对比
+│   ├── competitive-advantages.md # 12 维竞争优势
+│   └── market-opportunities.md  # 六大市场机会
+├── scripts/                     # 校验与图表脚本
+│   ├── validate_research_data.py
+│   ├── validate_round2.py
+│   ├── generate_capabilities.py
+│   └── generate_charts.py
+├── tests/                       # pytest 测试（18 项）
+├── verification/                # 数据质量与证据审计报告
+├── charts/                      # 行业分析图表（3 张）
 ├── report/                      # 行业研究报告（待产出）
-├── charts/                      # 行业分析图表（待产出）
 └── ppt/                         # 管理层汇报 PPT（待产出）
 ```
 
 ## 数据质量
 
-- 校验脚本：`python scripts/validate_research_data.py` → PASS（21 项检查通过，0 失败）。
-- 自动化测试：`python -m pytest tests/` → 9 passed。
-- 校验项：主键唯一、外键有效、必填字段、日期格式、市场规模数值与单位、预测/实际区分、事实分类与可信度枚举、事件去重。
-- 详细结果见 [verification/data_quality_report.md](verification/data_quality_report.md)。
+- Round 1 校验：`python scripts/validate_research_data.py` → PASS（21 项检查通过，0 失败）。
+- Round 2 校验：`python scripts/validate_round2.py` → PASS（7 项检查通过，0 失败）。
+- 自动化测试：`python -m pytest tests/` → 18 passed。
+- 校验项：主键唯一、外键有效、必填字段、日期格式、市场规模数值与单位、预测/实际区分、事实分类与可信度枚举、事件去重、22 产品覆盖、能力状态枚举、图表存在性。
+- 详细结果见 [verification/data_quality_report.md](verification/data_quality_report.md) 与 [verification/round2_evidence_report.md](verification/round2_evidence_report.md)。
 
 ## 已完成内容
 
 - 研究框架与对象定义（[docs/01](docs/01-research-framework.md)）。
 - 研究方法与质量规范（[docs/02](docs/02-methodology.md)）。
-- 5 张核心数据表落库（企业/产品/事件/市场规模/来源）。
+- 7 张数据表落库（企业/产品/事件/市场规模/来源/竞品矩阵/能力矩阵）。
 - 2024–2026 行业发展时间线（[analysis/industry-timeline.md](analysis/industry-timeline.md)）。
-- 数据校验脚本与 pytest 测试。
-- 数据字典与数据质量报告。
+- 玩家地图（[analysis/player-landscape.md](analysis/player-landscape.md)）——四类 21 家分类与竞争格局。
+- 产品定位矩阵（[analysis/product-positioning.md](analysis/product-positioning.md)）。
+- 六维能力对比（[analysis/competitive-analysis.md](analysis/competitive-analysis.md)）。
+- 12 维竞争优势（[analysis/competitive-advantages.md](analysis/competitive-advantages.md)）。
+- 六大市场机会（[analysis/market-opportunities.md](analysis/market-opportunities.md)）。
+- 3 张行业分析图表（[charts/](charts/)）。
+- 数据校验脚本、图表脚本与 pytest 测试（18 项）。
 
 ## 待核验事项
 
@@ -79,10 +96,12 @@
 - 部分企业成立年份、总部城市为近似值或未知（如 FastGPT 总部）。
 - 零一万物、阶跃星辰的 Agent 产品证据等级较低，需补充一阶产品证据。
 - 部分产品定价标「未知」，需核验官方定价页。
+- 能力矩阵中 56.1% 维度无公开证据（如实标 not_public，未臆断）。
+- 57 条来源 URL 尚未逐条可访问性核验。
 
 ## 剩余交付物
 
-本作品集的完整交付还包括：15–20 页行业研究报告（`report/`）、行业分析图表（`charts/`）、3–5 页管理层汇报 PPT（`ppt/`），以及竞品矩阵、商业模式与战略分析（`analysis/`）。上述内容将基于当前数据库逐步产出。
+本作品集的完整交付还包括：15–20 页行业研究报告（`report/`）、3–5 页管理层汇报 PPT（`ppt/`），以及商业模式与用户需求分析、行业趋势与战略建议（`analysis/`）。上述内容将基于当前数据库逐步产出。
 
 ## 快速入口
 
