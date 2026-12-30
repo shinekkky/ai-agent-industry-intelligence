@@ -1,0 +1,11 @@
+tool_id,tool_name,vendor,category,agent_specific,pricing_model,list_price,price_unit,open_source,self_host,commercial_status,acquisition,source_ids,evidence_status,notes
+AO-001,LangSmith,LangChain,Agent追踪/评测,是,usage_based,39,USD/席位/月,否,企业版可自托管,商业运营,未披露,SR-065,officially_claimed,LangGraph第一方;Plus $39/席位/月;$2.50/1k traces
+AO-002,Langfuse,Langfuse,Agent追踪/评测(开源),是,usage_based,29,USD/月,是(MIT核心),是,商业运营,2026-01被ClickHouse收购,SR-065,officially_claimed,Core $29/月;按unit计费;OSS可自托管
+AO-003,Helicone,Helicone,LLM网关/可观测,部分,usage_based,79,USD/月,是(Apache-2.0),是,维护模式,2026被Mintlify收购,SR-065,third_party_reported,Pro $79/月;收购后维护模式
+AO-004,Braintrust,Braintrust,评测优先平台,是,usage_based,249,USD/月,否,企业版本地,商业运营,未披露,SR-066,officially_claimed,Pro $249/月;按GB+分数计费
+AO-005,Arize Phoenix/AX,Arize,追踪+评测(OTel原生),是,usage_based,50,USD/月,是(Phoenix),是,商业运营,2026-10被Dynatrace收购,SR-066,officially_claimed,Phoenix开源自托管;AX Pro $50/月
+AO-006,Weights & Biases(Weave),Weights & Biases,实验追踪+Agent可观测,部分,usage_based,not_public,unknown,否,是,商业运营,2025-05被CoreWeave收购,SR-066,third_party_reported,Weave提供Agent追踪;定价未公开
+AO-007,Galileo,Galileo,护栏+评测,是,usage_based,100,USD/月,否,企业版本地,商业运营,2026-05被Cisco收购,SR-066,officially_claimed,Pro约$100/月;实时护栏
+AO-008,TruLens,TruEra,开源评测,部分,open_source,0,免费,是,是,开源项目,未披露,SR-066,third_party_reported,开源评测框架;商业版信息未公开
+AO-009,Microsoft Copilot Studio+Azure AI,Microsoft,云厂商Agent评测/治理,部分,usage_based,not_public,unknown,否,否,商业运营,未披露,SR-064,officially_claimed,提供ROI蓝图与评测;为相邻市场玩家
+AO-010,国内云厂商Agent平台评测模块,阿里/腾讯/百度/华为,云厂商Agent治理,部分,hybrid,not_public,unknown,否,否,商业运营,未披露,SR-019,officially_claimed,云厂商平台内置评测/监控;独立收费模式未公开

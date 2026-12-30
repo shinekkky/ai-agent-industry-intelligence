@@ -1,0 +1,23 @@
+pricing_id,company_id,product_id,vendor_name,pricing_model,list_price,price_unit,billing_period,free_tier,enterprise_pricing_visibility,deployment_type,currency,source_ids,fact_type,last_verified_date,notes
+PRC-001,CO-004,PR-001,字节跳动,hybrid,个人版19.9-999元/月;企业版498元起,CNY/月,monthly,是,public,public_cloud,CNY,SR-067,public_fact,2026-12-30,积分统一计量;企业版另含席位费约29元/席位/月;不同来源口径有差异
+PRC-002,CO-004,PR-002,字节跳动,subscription_tier,not_public,unknown,unknown,是,not_public,public_cloud,CNY,SR-013,company_claim,2026-12-30,扣子空间未披露公开价目
+PRC-003,CO-004,PR-003,字节跳动,subscription_tier,68/200/500元/月,CNY/月,monthly,是,public,public_cloud,CNY,SR-068,public_fact,2026-12-30,豆包付费版三档;连续包年688/2048/5088元
+PRC-004,CO-002,PR-004,腾讯,usage_based,1PU=0.001元,CNY/PU,usage_based,是,public,public_cloud,CNY,SR-016,public_fact,2026-12-30,体验版15000PU/月;企业版按量
+PRC-005,CO-002,PR-005,腾讯,free,免费,CNY,one_time,是,public,public_cloud,CNY,SR-017,public_fact,2026-12-30,已停服(2026-11-09)
+PRC-006,CO-003,PR-006,百度,usage_based,not_public,unknown,usage_based,是,contact_sales,public_cloud,CNY,SR-018,company_claim,2026-12-30,按量计费+资源包;具体单价未公开
+PRC-007,CO-001,PR-007,阿里云,usage_based,not_public,unknown,usage_based,是,contact_sales,public_cloud,CNY,SR-019,company_claim,2026-12-30,智能模式自动路由计费;单价见官方
+PRC-008,CO-006,PR-008,智谱,open_source,开源+API,unknown,usage_based,是,public,public_cloud+api,CNY,SR-010,public_fact,2026-12-30,模型MIT开源;API按量
+PRC-009,CO-007,PR-009,月之暗面,subscription_tier,49/99/199元/月,CNY/月,monthly,是,public,public_cloud,CNY,SR-022,public_fact,2026-12-30,三档订阅;含深度研究与OK Computer
+PRC-010,CO-008,PR-010,MiniMax,hybrid,not_public,unknown,unknown,是,contact_sales,public_cloud+api,CNY,SR-023,company_claim,2026-12-30,订阅+API;具体价目未公开
+PRC-011,CO-012,PR-011,蝴蝶效应(Manus),subscription_tier,not_public,unknown,unknown,否,not_public,public_cloud,USD,SR-040,company_claim,2026-12-30,曾邀请制后开放注册;公开价目未披露
+PRC-012,CO-013,PR-012,Dify,open_source,开源免费+企业版,unknown,one_time,是,contact_sales,private+cloud,CNY,SR-027,public_fact,2026-12-30,开源免费;企业版/私有化按项目
+PRC-013,CO-014,PR-013,FastGPT,open_source,开源免费+私有化,unknown,one_time,是,contact_sales,private,CNY,SR-027,public_fact,2026-12-30,开源免费;私有化按项目
+PRC-014,CO-018,PR-014,RAGFlow,open_source,开源免费+企业版,unknown,one_time,是,contact_sales,private+cloud,CNY,SR-036,public_fact,2026-12-30,开源免费;企业版按项目
+PRC-015,CO-005,PR-015,华为云,hybrid,not_public,unknown,unknown,未知,contact_sales,private+cloud,CNY,SR-025,company_claim,2026-12-30,按量+项目制;企业商用版2026-04公测
+PRC-016,CO-011,PR-016,蚂蚁,hybrid,not_public,unknown,unknown,是,not_public,public_cloud,CNY,SR-029,company_claim,2026-12-30,免费+增值;具体价目未公开
+PRC-017,CO-009,PR-017,科大讯飞,hybrid,not_public,unknown,unknown,是,contact_sales,public_cloud+api,CNY,SR-030,company_claim,2026-12-30,免费+订阅+API;具体价目未公开
+PRC-018,CO-010,PR-018,商汤,hybrid,not_public,unknown,unknown,未知,contact_sales,public_cloud+api,CNY,SR-046,company_claim,2026-12-30,订阅+API;具体价目未公开
+PRC-019,CO-015,PR-019,用友,project_delivery,not_public,unknown,unknown,否,contact_sales,private,CNY,SR-030,company_claim,2026-12-30,项目制+订阅;具体价目未公开
+PRC-020,CO-016,PR-020,金蝶,project_delivery,not_public,unknown,unknown,否,contact_sales,private,CNY,SR-031,company_claim,2026-12-30,项目制+订阅;具体价目未公开
+PRC-021,CO-017,PR-021,实在智能,project_delivery,not_public,unknown,unknown,否,contact_sales,private,CNY,SR-030,company_claim,2026-12-30,项目制;具体价目未公开
+PRC-022,CO-002,PR-022,腾讯,subscription_seat,not_public,unknown,unknown,未知,contact_sales,public_cloud,CNY,SR-058,company_claim,2026-12-30,Buddy One/WorkBuddy企业版;公开价目未披露

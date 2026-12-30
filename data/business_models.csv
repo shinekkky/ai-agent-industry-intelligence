@@ -1,0 +1,23 @@
+business_model_id,company_id,product_id,revenue_stream,buyer,value_metric,pricing_logic,delivery_mode,recurring_or_project,scalability,evidence_status,source_ids,notes
+BM-001,CO-004,PR-001,hybrid,企业+开发者,积分(模型推理+插件+检索),订阅套餐+积分计量,public_cloud,recurring,high,officially_claimed,SR-067,扣子个人订阅+企业席位
+BM-002,CO-004,PR-002,SaaS_subscription,企业,席位/项目空间,订阅制,public_cloud,recurring,high,officially_claimed,SR-013,扣子空间协作办公
+BM-003,CO-004,PR-003,SaaS_subscription,个人+企业,订阅档位,三档订阅,public_cloud,recurring,high,officially_claimed,SR-068,豆包付费版
+BM-004,CO-002,PR-004,usage_token,企业,PU(处理单元),按量计费1PU=0.001元,public_cloud,recurring,high,officially_claimed,SR-016,腾讯ADP
+BM-005,CO-002,PR-005,unknown,个人+轻量开发者,免费,免费(已停服),public_cloud,unknown,unknown,officially_claimed,SR-017,腾讯元器停服
+BM-006,CO-003,PR-006,usage_token,企业+开发者,Token/资源包,按量+资源包,public_cloud,recurring,high,officially_claimed,SR-018,千帆AppBuilder
+BM-007,CO-001,PR-007,usage_token,企业+开发者,Token,智能模式自动路由计费,public_cloud,recurring,high,officially_claimed,SR-019,阿里百炼
+BM-008,CO-006,PR-008,hybrid,个人+开发者,API调用量,开源+API按量,public_cloud,recurring,medium,officially_claimed,SR-010,AutoGLM开源+API
+BM-009,CO-007,PR-009,SaaS_subscription,个人+企业,订阅档位,49/99/199元/月,public_cloud,recurring,high,officially_claimed,SR-022,Kimi订阅
+BM-010,CO-008,PR-010,hybrid,个人+企业,订阅+API,订阅+API按量,public_cloud,recurring,medium,officially_claimed,SR-023,MiniMax Agent
+BM-011,CO-012,PR-011,SaaS_subscription,个人+企业,订阅,订阅制(价目未公开),public_cloud,recurring,medium,officially_claimed,SR-040,Manus订阅
+BM-012,CO-013,PR-012,hybrid,企业+开发者,企业版授权,开源免费+企业版,hybrid,mixed,medium,officially_claimed,SR-027,Dify开源+企业版
+BM-013,CO-014,PR-013,private_deployment,企业,私有化授权,开源免费+私有化,on_premise,project_based,medium,officially_claimed,SR-027,FastGPT私有化
+BM-014,CO-018,PR-014,private_deployment,企业,企业版授权,开源免费+企业版,hybrid,mixed,medium,officially_claimed,SR-036,RAGFlow企业版
+BM-015,CO-005,PR-015,hybrid,企业,按量+项目,按量+项目制,hybrid,mixed,medium,officially_claimed,SR-025,华为AgentArts
+BM-016,CO-011,PR-016,marketplace_revenue_share,商家+企业,生态分成/增值,免费+增值/分成,public_cloud,recurring,high,officially_claimed,SR-029,蚂蚁百宝箱生态
+BM-017,CO-009,PR-017,hybrid,企业+个人,订阅+API,免费+订阅+API,public_cloud,recurring,medium,officially_claimed,SR-030,讯飞星火
+BM-018,CO-010,PR-018,hybrid,企业+开发者,订阅+API,订阅+API,public_cloud,recurring,medium,officially_claimed,SR-046,商汤日日新
+BM-019,CO-015,PR-019,hybrid,企业,项目+订阅,项目制+订阅,on_premise,project_based,low,officially_claimed,SR-030,用友YonGPT
+BM-020,CO-016,PR-020,hybrid,企业,项目+订阅,项目制+订阅,on_premise,project_based,low,officially_claimed,SR-031,金蝶苍穹
+BM-021,CO-017,PR-021,project_delivery,企业,项目交付,项目制,on_premise,project_based,low,officially_claimed,SR-030,实在Agent
+BM-022,CO-002,PR-022,SaaS_subscription,企业,席位/订阅,企业版订阅,public_cloud,recurring,high,officially_claimed,SR-058,腾讯Buddy One

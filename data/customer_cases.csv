@@ -1,0 +1,12 @@
+case_id,company_id,product_id,vendor_name,customer_name,industry,use_case,deployment_scope,customer_type,business_metric,baseline,after_value,improvement,measurement_period,customer_or_vendor_reported,contract_value,currency,contract_date,source_ids,evidence_status,confidence_level,notes
+CS-001,CO-005,PR-015,华为云,雅砻江公司,能源/水电,智慧运营大模型/多套业务智能体,企业私有化,enterprise,未知,,,未知,2026,vendor_reported,,,2026,SR-048,vendor_reported,medium,客户名称公开;业务指标未披露;华为官方联合披露
+CS-002,CO-011,PR-016,蚂蚁百宝箱,万达,商业地产,商圈智能体(逛街Agent),公开云,enterprise,未知,,,未知,2026,vendor_reported,,,2026,SR-029,vendor_reported,medium,客户名称公开;为商业综合体智能方案首个落地
+CS-003,CO-011,PR-016,蚂蚁百宝箱,浙江卫健委,医疗/政务,数字健康人安诊儿,公开云,government,未知,,,未知,2025,vendor_reported,,,2025,SR-029,vendor_reported,medium,政务客户公开;业务指标未披露
+CS-004,CO-013,PR-012,Dify,马士基(Maersk),物流/供应链,企业知识管理与LLM应用,私有化,enterprise,未知,,,未知,2026,vendor_reported,,,2026,SR-027,vendor_reported,medium,客户名称来自Dify披露的企业客户名单
+CS-005,CO-013,PR-012,Dify,诺华(Novartis),医药,企业知识管理与LLM应用,私有化,enterprise,未知,,,未知,2026,vendor_reported,,,2026,SR-027,vendor_reported,medium,客户名称公开;无量化指标
+CS-006,,,联想乐享,未披露,客服,企业超级智能体(客服场景),企业私有化,enterprise,服务覆盖率,35%,90%,+55个百分点,2025,vendor_reported,,,2025,SR-060,vendor_reported,medium,联想自述:意图识别准确率96.2%;ROI 255%;年化节省1.2亿元;需独立验证
+CS-007,,,快手,快手内部,互联网,用户体验部AI客服,企业内部,enterprise,累计降本,未披露,超1亿元(三年),ROI>1,2023-2025,customer_reported,,,2026,SR-061,customer_reported,medium,快手自述含算力+产研人力的财务口径核算;非独立审计
+CS-008,,,探域,妙可蓝多,食品/快消,电商客服智能体,公开云,enterprise,客服响应时间,20秒以上,10秒,约50%,2025-2026,vendor_reported,,,2026,SR-062,vendor_reported,medium,科技日报峰会披露;客服人力费比降25%以上
+CS-009,,,OpenAI,Ringg,客服外包/BPO,客服智能体(65%来电解决),公开云,enterprise,来电解决率,未披露,65%,65%来电解决,2025,vendor_reported,,,2026,SR-063,vendor_reported,medium,OpenAI官方案例;厂商自述
+CS-010,,,OpenAI,Policybazaar,金融/保险,客服智能体,公开云,enterprise,响应时间,8-12分钟,60秒内,改善88%,2025,vendor_reported,,,2026,SR-063,vendor_reported,medium,67%来电无需人工;运营成本降70%(厂商自述)
+CS-011,,,Microsoft,未披露,客服,客服Agent(ROI蓝图估算),公开云,enterprise,年化节省估算,未披露,约464万美元/年,估算值,2026,vendor_reported,,,2026,SR-064,vendor_reported,low,为Microsoft ROI计算蓝图示例,非真实客户审计数据

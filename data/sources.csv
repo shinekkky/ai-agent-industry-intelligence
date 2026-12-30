@@ -56,3 +56,14 @@ SR-056,智能体规范应用与创新发展实施意见,中国网信办,政府/�
 SR-057,华为发布智果AgentArts企业Agent平台规模化落地进展,华为,企业官方,2026-09-18,https://www.huawei.com/cn/news/2026/9/hc-agentic-infra-industry-ai,2026-12-29,高,企业官方新闻稿(数据为企业声明),定性+定量,客户覆盖/落地,events.csv,2026-12-29
 SR-058,腾讯发布Buddy One套件及WorkBuddy企业版,央广网,媒体,2026-10-29,https://tech.cnr.cn/techgd/20261029/t20261029_527856346.shtml,2026-12-29,高,权威媒体,定性,产品发布,events.csv/products.csv,2026-12-29
 SR-059,沙利文联合头豹发布企业级Agent智能体解决方案市场报告,沙利文/头豹,研究机构,2026-11-11,https://www.frostchina.com/content/insight/detail/6af4275c91215513012b15a2,2026-12-29,高,研究机构官方发布,定性,落地约束/需求,events.csv,2026-12-29
+SR-060,联想乐享企业超级智能体案例,中国计算机学会CCF,研究机构/官方,2025,https://ccf.org.cn/EDC2025/news_d_2048,2026-12-30,高,官方大会案例披露(厂商自述指标),定量,客服ROI/覆盖率,data/customer_cases.csv,2026-12-30
+SR-061,快手用户体验部AI落地踩坑实录,网易,媒体,2026,https://m.163.com/dy/article/L3NCS52V0511FQO9.html,2026-12-30,中,媒体访谈(企业自述),定量,客服降本/ROI,data/customer_cases.csv,2026-12-30
+SR-062,AI在客户服务领域应用客户服务峰会案例,科技日报,媒体,2026-01,https://www.stdaily.com/web/gdxw/2026-01/24/content_465746.html,2026-12-30,高,权威媒体,定量,客服响应/人力费比,data/customer_cases.csv,2026-12-30
+SR-063,Ringg AI智慧体运用OpenAI解决65%客服来电,OpenAI,企业官方,2026,https://openai.com/zh-Hant/index/ringg/,2026-12-30,高,官方案例(厂商自述,需注意),定量,客服来电解决率,data/customer_cases.csv,2026-12-30
+SR-064,衡量智能体价值的用例蓝图,Microsoft,企业官方,2026,https://learn.microsoft.com/zh-cn/microsoft-copilot-studio/guidance/agent-business-value-use-case-blueprints,2026-12-30,高,官方ROI方法论,定量,ROI/节省工时,data/customer_cases.csv,2026-12-30
+SR-065,LLM Observability Tools 2026定价与免费档对比,morphllm.com,媒体/行业,2026,https://www.morphllm.com/llm-observability-tools,2026-12-30,中,行业对比文章,定量,AgentOps定价,data/agentops_products.csv,2026-12-30
+SR-066,10 best AI observability tools for agents 2026,Mintlify,媒体/行业,2026,https://www.mintlify.com/library/best-ai-observability-tools,2026-12-30,中,行业对比文章,定量,AgentOps定价/并购,data/agentops_products.csv,2026-12-30
+SR-067,扣子Coze价格2026(个人/团队/企业),micount.cn,媒体/行业,2026,https://micount.cn/tw/blog/coze-price.html,2026-12-30,中,行业整理(建议以官方为准),定量,扣子定价,data/pricing_database.csv,2026-12-30
+SR-068,豆包付费版:AI变现分水岭,北京商报,媒体,2026-05,https://www.bbtnews.com.cn/2026/0505/592560.shtml,2026-12-30,高,权威财经媒体,定量,豆包订阅定价,data/pricing_database.csv,2026-12-30
+SR-069,企业Agent最佳实践观察:算好当下ROI,IDC,研究机构,2026,https://dev.idc.com/resource-center/blog/%e4%bc%81%e4%b8%9a-agent-%e6%9c%80%e4%bd%b3%e5%ae%9e%e8%b7%b5%e8%a7%82%e5%af%9f%ef%bc%9a%e7%ae%97%e5%a5%bd%e5%bd%93%e4%b8%8broi%ef%bc%8c%e5%b8%83%e5%b1%80%e7%bb%84%e7%bb%87%e9%95%bf%e6%9c%9f%e8%bd%ac/,2026-12-30,高,权威机构,定量,ROI公式/挑战,analysis/customer-demand.md,2026-12-30
+SR-070,国内大模型应用计费模式现状及趋势,阿里云开发者社区,媒体/行业,2026,https://developer.aliyun.com/article/1724316,2026-12-30,中,行业分析,定性+定量,计费模式,analysis/pricing-models.md,2026-12-30

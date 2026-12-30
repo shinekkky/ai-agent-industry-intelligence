@@ -1,0 +1,4 @@
+scenario_id,scenario_name,monthly_tasks,avg_model_calls_per_task,avg_input_tokens,avg_output_tokens,input_price_per_million,output_price_per_million,infrastructure_cost,storage_cost,human_review_cost,deployment_cost,other_cost,assumption_source,fact_type,notes
+SC-001,轻量Agent(简单问答+少量工具),100000,2,1500,300,0.5,2.0,200,50,0,0,100,illustrative_assumption,illustrative_assumption,月度任务10万次;每次2次模型调用;token价格为示意非特定厂商
+SC-002,中等复杂度Agent(多步规划+工具),50000,5,4000,800,0.5,2.0,500,200,3000,500,200,illustrative_assumption,illustrative_assumption,月度5万任务;每次5次调用;含部分人工审核
+SC-003,高复杂度Agent(长上下文+多工具协同),10000,20,20000,4000,0.5,2.0,1500,500,5000,2000,500,illustrative_assumption,illustrative_assumption,月度1万任务;每次20次调用;长上下文高token

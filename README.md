@@ -10,7 +10,7 @@
 - **研究问题**：谁在竞争（竞争格局）、如何赚钱（商业模式）、需求在哪（客户与用户）、壁垒与机会在哪（战略判断）。
 - **质量底线**：不编造任何市场规模、企业收入、用户数量、融资数据或产品功能；所有关键数据必须有来源、日期、统计口径和单位；严格区分「公开事实 / 企业声明 / 第三方估算 / 分析判断」。
 
-## 数据库结构（7 张表）
+## 数据库结构（12 张表）
 
 | 表 | 文件 | 说明 |
 |----|------|------|
@@ -18,17 +18,23 @@
 | 产品数据库 | [data/products.csv](data/products.csv) | 22 个 Agent 产品：类型、能力、模型、工具/MCP/工作流/多 Agent 支持、部署、定价 |
 | 行业事件库 | [data/events.csv](data/events.csv) | 52 条 2024–2026 行业事件：发布、融资、并购、政策、生态 |
 | 市场规模数据 | [data/market_size.csv](data/market_size.csv) | 13 条多机构市场规模与口径对比（IDC/艾瑞/沙利文/艾媒/赛迪/信通院） |
-| 来源注册表 | [data/sources.csv](data/sources.csv) | 57 条来源记录：机构、类型、链接、可信度评级 |
+| 来源注册表 | [data/sources.csv](data/sources.csv) | 68 条来源记录：机构、类型、链接、可信度评级 |
 | 竞品矩阵 | [data/competitive_matrix.csv](data/competitive_matrix.csv) | 22 个产品的定位、目标客户、生态集成、竞争范围（Round 2） |
 | 能力矩阵 | [data/product_capabilities.csv](data/product_capabilities.csv) | 22 产品 × 6 维度 = 132 条能力证据记录（Round 2） |
+| 客户案例库 | [data/customer_cases.csv](data/customer_cases.csv) | 11 个商业化客户案例：行业、场景、指标、证据质量（Round 3） |
+| 定价数据库 | [data/pricing_database.csv](data/pricing_database.csv) | 22 个产品的定价模式、标价、币种、可见性（Round 3） |
+| 商业模式库 | [data/business_models.csv](data/business_models.csv) | 22 个产品的收入流、交付方式、可扩展性（Round 3） |
+| 成本假设 | [data/cost_assumptions.csv](data/cost_assumptions.csv) | 3 个成本情景假设（illustrative_assumption，Round 3） |
+| AgentOps 产品 | [data/agentops_products.csv](data/agentops_products.csv) | 10 个 AgentOps/可观测性产品（Round 3） |
 
 字段定义与表间关联见 [docs/05-round1-data-dictionary.md](docs/05-round1-data-dictionary.md)。
 
 ## 当前数据规模
 
-- 企业 21 家、产品 22 个、事件 52 条、市场规模 13 条、来源 57 条。
+- 企业 21 家、产品 22 个、事件 52 条、市场规模 13 条、来源 68 条。
 - 竞品矩阵 22 条、能力矩阵 132 条（22 产品 × 6 维度）。
-- 事实四分类：公开事实 / 企业声明 / 第三方估算 / 分析。
+- 客户案例 11 条、定价 22 条、商业模式 22 条、成本情景 3 条、AgentOps 产品 10 条。
+- 事实七分类（Round 3）：公开事实 / 企业声明 / 第三方估算 / 合同采购 / 客户披露 / 分析判断 / 演示假设。
 - 数据已通过自动化校验（见下文「数据质量」）。
 
 ## 研究方法
@@ -55,26 +61,34 @@
 │   ├── product-positioning.md   # 产品定位矩阵
 │   ├── competitive-analysis.md  # 六维能力对比
 │   ├── competitive-advantages.md # 12 维竞争优势
-│   └── market-opportunities.md  # 六大市场机会
-├── scripts/                     # 校验与图表脚本
-│   ├── validate_research_data.py
-│   ├── validate_round2.py
-│   ├── generate_capabilities.py
-│   └── generate_charts.py
-├── tests/                       # pytest 测试（18 项）
-├── verification/                # 数据质量与证据审计报告
-├── charts/                      # 行业分析图表（3 张）
+│   ├── market-opportunities.md  # 市场机会（含 Round 3 评分附录）
+│   ├── customer-demand.md       # 客户需求与决策链（Round 3）
+│   ├── pricing-models.md        # 定价体系（Round 3）
+│   ├── business-model-analysis.md # 商业模式（Round 3）
+│   ├── cost-structure.md        # 成本结构（Round 3）
+│   ├── commercialization-cases.md # 商业化案例（Round 3）
+│   ├── commercialization-barriers.md # 商业化障碍（Round 3）
+│   └── agentops-market.md       # AgentOps 专项（Round 3）
+├── scripts/                     # 校验、成本模型与图表脚本
+│   ├── validate_research_data.py / validate_round2.py / validate_round3.py
+│   ├── generate_capabilities.py / generate_charts.py / generate_round3_charts.py
+│   └── model_cost_scenarios.py
+├── tests/                       # pytest 测试（29 项）
+├── verification/                # 数据质量与证据审计报告（Round 1/2/3）
+├── charts/                      # 行业分析图表（8 张）
 ├── report/                      # 行业研究报告（待产出）
 └── ppt/                         # 管理层汇报 PPT（待产出）
 ```
 
 ## 数据质量
 
-- Round 1 校验：`python scripts/validate_research_data.py` → PASS（21 项检查通过，0 失败）。
-- Round 2 校验：`python scripts/validate_round2.py` → PASS（7 项检查通过，0 失败）。
-- 自动化测试：`python -m pytest tests/` → 18 passed。
-- 校验项：主键唯一、外键有效、必填字段、日期格式、市场规模数值与单位、预测/实际区分、事实分类与可信度枚举、事件去重、22 产品覆盖、能力状态枚举、图表存在性。
-- 详细结果见 [verification/data_quality_report.md](verification/data_quality_report.md) 与 [verification/round2_evidence_report.md](verification/round2_evidence_report.md)。
+- Round 1 校验：`python scripts/validate_research_data.py` → PASS（0 失败）。
+- Round 2 校验：`python scripts/validate_round2.py` → PASS（0 失败）。
+- Round 3 校验：`python scripts/validate_round3.py` → PASS（0 失败）。
+- 自动化测试：`python -m pytest tests/` → 29 passed。
+- 成本模型：`python scripts/model_cost_scenarios.py`（可复现，含敏感性分析）。
+- 校验项：主键唯一、外键有效、枚举合法、价格币种与单位、合同金额与标价分离、假设数据标签、客户案例证据类型、图表存在性。
+- 详细结果见 [verification/data_quality_report.md](verification/data_quality_report.md)、[verification/round2_evidence_report.md](verification/round2_evidence_report.md)、[verification/round3_evidence_report.md](verification/round3_evidence_report.md)。
 
 ## 已完成内容
 
@@ -86,9 +100,14 @@
 - 产品定位矩阵（[analysis/product-positioning.md](analysis/product-positioning.md)）。
 - 六维能力对比（[analysis/competitive-analysis.md](analysis/competitive-analysis.md)）。
 - 12 维竞争优势（[analysis/competitive-advantages.md](analysis/competitive-advantages.md)）。
-- 六大市场机会（[analysis/market-opportunities.md](analysis/market-opportunities.md)）。
-- 3 张行业分析图表（[charts/](charts/)）。
-- 数据校验脚本、图表脚本与 pytest 测试（18 项）。
+- 六大市场机会（[analysis/market-opportunities.md](analysis/market-opportunities.md)）与商业化机会评分。
+- 客户需求分析（[analysis/customer-demand.md](analysis/customer-demand.md)）。
+- 定价体系（[analysis/pricing-models.md](analysis/pricing-models.md)）、商业模式（[analysis/business-model-analysis.md](analysis/business-model-analysis.md)）。
+- 成本结构（[analysis/cost-structure.md](analysis/cost-structure.md)）与可复现成本情景模型。
+- 商业化案例（[analysis/commercialization-cases.md](analysis/commercialization-cases.md)）与障碍（[analysis/commercialization-barriers.md](analysis/commercialization-barriers.md)）。
+- AgentOps 专项研究（[analysis/agentops-market.md](analysis/agentops-market.md)）。
+- 8 张行业分析图表（[charts/](charts/)）。
+- 数据校验脚本、成本模型、图表脚本与 pytest 测试（29 项）。
 
 ## 待核验事项
 
